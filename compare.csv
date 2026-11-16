@@ -1,0 +1,193 @@
+table,row,column,stream_position,published,generated,diff
+Table 2,1,Node horizontal coordinate (km),4206,17.56,17.564081018877843,-4.08e-03
+Table 2,2,Node horizontal coordinate (km),4207,14.69,14.691409273271159,-1.41e-03
+Table 2,3,Node horizontal coordinate (km),4208,12.57,12.56656256944316,3.44e-03
+Table 2,4,Node horizontal coordinate (km),4209,2.62,2.622312037829502,-2.31e-03
+Table 2,5,Node horizontal coordinate (km),4210,12.80,12.800113227955142,-1.13e-04
+Table 2,6,Node horizontal coordinate (km),4211,9.48,9.47696953537566,3.03e-03
+Table 2,7,Node horizontal coordinate (km),4212,16.56,16.55969866280972,3.01e-04
+Table 2,8,Node horizontal coordinate (km),4213,3.93,3.933238017240863,-3.24e-03
+Table 2,9,Node horizontal coordinate (km),4214,10.29,10.28782023065462,2.18e-03
+Table 2,10,Node horizontal coordinate (km),4215,2.93,2.934077771837864,-4.08e-03
+Table 2,11,Node horizontal coordinate (km),4216,7.00,6.997153974035837,2.85e-03
+Table 2,12,Node horizontal coordinate (km),4217,4.21,4.212505167779236,-2.51e-03
+Table 2,13,Node horizontal coordinate (km),4218,13.63,13.629028427815935,9.72e-04
+Table 2,14,Node horizontal coordinate (km),4219,2.11,2.1130019830134,-3.00e-03
+Table 2,15,Node horizontal coordinate (km),4220,7.15,7.1549039878089005,-4.90e-03
+Table 2,16,Node horizontal coordinate (km),4221,7.87,7.869237446162879,7.63e-04
+Table 2,17,Node horizontal coordinate (km),4222,17.78,17.779280244351387,7.20e-04
+Table 2,18,Node horizontal coordinate (km),4223,9.04,9.040061843564477,-6.18e-05
+Table 2,19,Node horizontal coordinate (km),4224,17.59,17.59400950624535,-4.01e-03
+Table 2,20,Node horizontal coordinate (km),4225,6.34,6.336838981404507,3.16e-03
+Table 2,21,Node horizontal coordinate (km),4226,3.96,3.955795910307513,4.20e-03
+Table 2,22,Node horizontal coordinate (km),4227,17.57,17.567134011623594,2.87e-03
+Table 2,23,Node horizontal coordinate (km),4228,12.85,12.846815422686323,3.18e-03
+Table 2,24,Node horizontal coordinate (km),4229,13.52,13.51562066590558,4.38e-03
+Table 2,25,Node horizontal coordinate (km),4230,17.83,17.832574899103648,-2.57e-03
+Table 2,26,Node horizontal coordinate (km),4231,0.40,0.40474133561605935,-4.74e-03
+Table 2,27,Node horizontal coordinate (km),4232,3.56,3.561404250475449,-1.40e-03
+Table 2,28,Node horizontal coordinate (km),4233,17.05,17.048944616870124,1.06e-03
+Table 2,29,Node horizontal coordinate (km),4234,16.38,16.382815135994996,-2.82e-03
+Table 2,30,Node horizontal coordinate (km),4235,2.93,2.9288841435798383,1.12e-03
+Table 2,31,Node horizontal coordinate (km),4236,8.13,8.132012893927199,-2.01e-03
+Table 2,32,Node horizontal coordinate (km),4237,10.28,10.284953135474456,-4.95e-03
+Table 2,33,Node horizontal coordinate (km),4238,8.60,8.597987024823771,2.01e-03
+Table 2,34,Node horizontal coordinate (km),4239,1.95,1.954304697849943,-4.30e-03
+Table 2,35,Node horizontal coordinate (km),4240,10.21,10.210920460829984,-9.20e-04
+Table 2,36,Node horizontal coordinate (km),4241,14.01,14.013435090891148,-3.44e-03
+Table 2,1,Node ordinate (km),4242,2.16,2.1623969388495223,-2.40e-03
+Table 2,2,Node ordinate (km),4243,3.31,3.3116183614365693,-1.62e-03
+Table 2,3,Node ordinate (km),4244,0.27,0.2683484595885232,1.65e-03
+Table 2,4,Node ordinate (km),4245,3.21,3.212304891503222,-2.30e-03
+Table 2,5,Node ordinate (km),4246,2.48,2.480044635431647,-4.46e-05
+Table 2,6,Node ordinate (km),4247,2.12,2.1192151821316667,7.85e-04
+Table 2,7,Node ordinate (km),4248,0.21,0.20928573374234555,7.14e-04
+Table 2,8,Node ordinate (km),4249,3.64,3.641519987491717,-1.52e-03
+Table 2,9,Node ordinate (km),4250,1.92,1.9158113939238814,4.19e-03
+Table 2,10,Node ordinate (km),4251,1.14,1.1371055669959738,2.89e-03
+Table 2,11,Node ordinate (km),4252,0.27,0.26759809684422536,2.40e-03
+Table 2,12,Node ordinate (km),4253,3.18,3.177737734335542,2.26e-03
+Table 2,13,Node ordinate (km),4254,0.17,0.1738594049127626,-3.86e-03
+Table 2,14,Node ordinate (km),4255,3.12,3.1192995616423183,7.00e-04
+Table 2,15,Node ordinate (km),4256,1.79,1.7890247044529473,9.75e-04
+Table 2,16,Node ordinate (km),4257,2.25,2.2465648337093005,3.44e-03
+Table 2,17,Node ordinate (km),4258,3.93,3.9286813023529037,1.32e-03
+Table 2,18,Node ordinate (km),4259,3.19,3.1947506184912653,-4.75e-03
+Table 2,19,Node ordinate (km),4260,2.60,2.6034244419820607,-3.42e-03
+Table 2,20,Node ordinate (km),4261,3.45,3.4469680639869242,3.03e-03
+Table 2,21,Node ordinate (km),4262,0.73,0.732076601553318,-2.08e-03
+Table 2,22,Node ordinate (km),4263,0.22,0.22300226456965005,-3.00e-03
+Table 2,23,Node ordinate (km),4264,1.29,1.2926408036316734,-2.64e-03
+Table 2,24,Node ordinate (km),4265,0.72,0.7213599647950449,-1.36e-03
+Table 2,25,Node ordinate (km),4266,2.50,2.5018929018417686,-1.89e-03
+Table 2,26,Node ordinate (km),4267,1.99,1.9902009511707692,-2.01e-04
+Table 2,27,Node ordinate (km),4268,2.87,2.8717113951154754,-1.71e-03
+Table 2,28,Node ordinate (km),4269,0.23,0.22740203117014576,2.60e-03
+Table 2,29,Node ordinate (km),4270,0.48,0.47631666117888544,3.68e-03
+Table 2,30,Node ordinate (km),4271,2.11,2.1077832584934093,2.22e-03
+Table 2,31,Node ordinate (km),4272,3.51,3.5140945698765296,-4.09e-03
+Table 2,32,Node ordinate (km),4273,2.15,2.1457680865878195,4.23e-03
+Table 2,33,Node ordinate (km),4274,1.90,1.898008123881829,1.99e-03
+Table 2,34,Node ordinate (km),4275,0.01,0.013569924065719701,-3.57e-03
+Table 2,35,Node ordinate (km),4276,2.79,2.785241258579976,4.76e-03
+Table 2,36,Node ordinate (km),4277,2.44,2.440153638442826,-1.54e-04
+Table 2,1,Number of electric vehicles (Vehicle),4452,96,95.85702027902516,1.43e-01
+Table 2,2,Number of electric vehicles (Vehicle),4453,122,158.69815871475572,-3.67e+01
+Table 2,3,Number of electric vehicles (Vehicle),4454,145,144.8088465699082,1.91e-01
+Table 2,4,Number of electric vehicles (Vehicle),4455,65,64.63027219771719,3.70e-01
+Table 2,5,Number of electric vehicles (Vehicle),4456,96,95.73053667755312,2.69e-01
+Table 2,6,Number of electric vehicles (Vehicle),4457,106,106.05987852226238,-5.99e-02
+Table 2,7,Number of electric vehicles (Vehicle),4458,149,149.47767512336563,-4.78e-01
+Table 2,8,Number of electric vehicles (Vehicle),4459,147,147.35264608184565,-3.53e-01
+Table 2,9,Number of electric vehicles (Vehicle),4460,174,173.82712524667858,1.73e-01
+Table 2,10,Number of electric vehicles (Vehicle),4461,171,170.56637572552233,4.34e-01
+Table 2,11,Number of electric vehicles (Vehicle),4462,111,111.00784655740085,-7.85e-03
+Table 2,12,Number of electric vehicles (Vehicle),4463,91,91.03531188528136,-3.53e-02
+Table 2,13,Number of electric vehicles (Vehicle),4464,101,100.79366930590868,2.06e-01
+Table 2,14,Number of electric vehicles (Vehicle),4465,67,67.498860317235,-4.99e-01
+Table 2,15,Number of electric vehicles (Vehicle),4466,69,69.44317026187163,-4.43e-01
+Table 2,16,Number of electric vehicles (Vehicle),4467,172,171.9830279503702,1.70e-02
+Table 2,17,Number of electric vehicles (Vehicle),4468,133,133.2437798600709,-2.44e-01
+Table 2,18,Number of electric vehicles (Vehicle),4469,112,111.72967726228282,2.70e-01
+Table 2,19,Number of electric vehicles (Vehicle),4470,84,84.01108990865984,-1.11e-02
+Table 2,20,Number of electric vehicles (Vehicle),4471,178,178.43243322808024,-4.32e-01
+Table 2,21,Number of electric vehicles (Vehicle),4472,136,136.19895501145464,-1.99e-01
+Table 2,22,Number of electric vehicles (Vehicle),4473,110,109.98263473674473,1.74e-02
+Table 2,23,Number of electric vehicles (Vehicle),4474,87,87.49316285064253,-4.93e-01
+Table 2,24,Number of electric vehicles (Vehicle),4475,94,94.35642367755946,-3.56e-01
+Table 2,25,Number of electric vehicles (Vehicle),4476,170,169.75094247882998,2.49e-01
+Table 2,26,Number of electric vehicles (Vehicle),4477,135,134.6671750286255,3.33e-01
+Table 2,27,Number of electric vehicles (Vehicle),4478,66,66.16453120017275,-1.65e-01
+Table 2,28,Number of electric vehicles (Vehicle),4479,118,117.90111979687144,9.89e-02
+Table 2,29,Number of electric vehicles (Vehicle),4480,170,169.55990914030903,4.40e-01
+Table 2,30,Number of electric vehicles (Vehicle),4481,159,159.3126925685715,-3.13e-01
+Table 2,31,Number of electric vehicles (Vehicle),4482,74,73.57775677107938,4.22e-01
+Table 2,32,Number of electric vehicles (Vehicle),4483,61,61.120969678732116,-1.21e-01
+Table 2,33,Number of electric vehicles (Vehicle),4484,116,115.76166476789277,2.38e-01
+Table 2,34,Number of electric vehicles (Vehicle),4485,143,142.61999380791278,3.80e-01
+Table 2,35,Number of electric vehicles (Vehicle),4486,127,126.68898756202577,3.11e-01
+Table 2,36,Number of electric vehicles (Vehicle),4487,91,91.1622360417077,-1.62e-01
+Table 3,1,Node horizontal coordinate (km),4279,1.41,1.4108903606241323,-8.90e-04
+Table 3,1,Node ordinate (km),4312,2.48,2.4789611370091267,1.04e-03
+Table 3,2,Node horizontal coordinate (km),4280,2.92,2.922119389375883,-2.12e-03
+Table 3,2,Node ordinate (km),4313,1.94,1.943587631741679,-3.59e-03
+Table 3,3,Node horizontal coordinate (km),4281,3.75,3.7540220362617758,-4.02e-03
+Table 3,3,Node ordinate (km),4314,2.01,2.0111238002726384,-1.12e-03
+Table 3,4,Node horizontal coordinate (km),4282,4.10,4.102130953385863,-2.13e-03
+Table 3,4,Node ordinate (km),4315,1.79,1.7894940040252085,5.06e-04
+Table 3,5,Node horizontal coordinate (km),4283,5.07,5.07423230133852,-4.23e-03
+Table 3,5,Node ordinate (km),4316,1.76,1.7626163289934778,-2.62e-03
+Table 3,6,Node horizontal coordinate (km),4284,6.63,6.630570240472775,-5.70e-04
+Table 3,6,Node ordinate (km),4317,1.33,1.3259073926292322,4.09e-03
+Table 3,7,Node horizontal coordinate (km),4285,7.16,7.157913372690668,2.09e-03
+Table 3,7,Node ordinate (km),4318,2.61,2.6050409881354817,4.96e-03
+Table 3,8,Node horizontal coordinate (km),4286,8.88,8.881850879016481,-1.85e-03
+Table 3,8,Node ordinate (km),4319,2.81,2.810069668778816,-6.97e-05
+Table 3,9,Node horizontal coordinate (km),4287,9.43,9.431491807989895,-1.49e-03
+Table 3,9,Node ordinate (km),4320,2.57,2.5696795788781217,3.20e-04
+Table 3,10,Node horizontal coordinate (km),4288,10.90,10.899247336465073,7.53e-04
+Table 3,10,Node ordinate (km),4321,1.48,1.4817955623434182,-1.80e-03
+Table 3,11,Node horizontal coordinate (km),4289,11.98,11.979745918100791,2.54e-04
+Table 3,11,Node ordinate (km),4322,2.64,2.64451367176959,-4.51e-03
+Table 3,12,Node horizontal coordinate (km),4290,12.36,12.362482825675645,-2.48e-03
+Table 3,12,Node ordinate (km),4323,1.03,1.0252507948449092,4.75e-03
+Table 3,13,Node horizontal coordinate (km),4291,13.68,13.681426755402201,-1.43e-03
+Table 3,13,Node ordinate (km),4324,2.14,2.139307453732654,6.93e-04
+Table 3,14,Node horizontal coordinate (km),4292,14.61,14.61119479517512,-1.19e-03
+Table 3,14,Node ordinate (km),4325,1.92,1.9237004263407962,-3.70e-03
+Table 3,15,Node horizontal coordinate (km),4293,15.09,15.092592097850824,-2.59e-03
+Table 3,15,Node ordinate (km),4326,1.42,1.4217233250162975,-1.72e-03
+Table 3,16,Node horizontal coordinate (km),4294,16.72,16.71781475912875,2.19e-03
+Table 3,16,Node ordinate (km),4327,2.03,2.03243752793728,-2.44e-03
+Table 3,17,Node horizontal coordinate (km),4295,17.78,17.78044812123489,-4.48e-04
+Table 3,17,Node ordinate (km),4328,1.29,1.2943213439764862,-4.32e-03
+Table 3,18,Node horizontal coordinate (km),4297,1.20,1.2000869543109616,-8.70e-05
+Table 3,18,Node ordinate (km),4329,0.82,0.8199020263960896,9.80e-05
+Table 3,19,Node horizontal coordinate (km),4298,1.70,1.6973375231524392,2.66e-03
+Table 3,19,Node ordinate (km),4330,0.39,0.3898736126876182,1.26e-04
+Table 3,20,Node horizontal coordinate (km),4296,2.64,2.6405841355971322,-5.84e-04
+Table 3,20,Node ordinate (km),4331,0.01,0.012076714280469029,-2.08e-03
+Table 3,21,Node horizontal coordinate (km),4299,3.15,3.1519570727970136,-1.96e-03
+Table 3,21,Node ordinate (km),4332,0.18,0.17700126239240718,3.00e-03
+Table 3,22,Node horizontal coordinate (km),4300,3.31,3.30818321093434,1.82e-03
+Table 3,22,Node ordinate (km),4333,3.75,3.7493601273244135,6.40e-04
+Table 3,23,Node horizontal coordinate (km),4301,2.41,2.408066486853708,1.93e-03
+Table 3,23,Node ordinate (km),4334,3.67,3.668193450764497,1.81e-03
+Table 3,24,Node horizontal coordinate (km),4302,2.84,2.842404924980061,-2.40e-03
+Table 3,24,Node ordinate (km),4335,3.25,3.2478301642988296,2.17e-03
+Table 3,25,Node horizontal coordinate (km),4303,6.25,6.252737833114196,-2.74e-03
+Table 3,25,Node ordinate (km),4336,3.90,3.8984173305825687,1.58e-03
+Table 3,26,Node horizontal coordinate (km),4304,11.97,11.965271159655657,4.73e-03
+Table 3,26,Node ordinate (km),4337,3.28,3.278610198769705,1.39e-03
+Table 3,27,Node horizontal coordinate (km),4305,8.81,8.813964229065029,-3.96e-03
+Table 3,27,Node ordinate (km),4338,3.44,3.441773070021729,-1.77e-03
+Table 3,28,Node horizontal coordinate (km),4306,6.80,6.801299973079445,-1.30e-03
+Table 3,28,Node ordinate (km),4339,3.10,3.1038778918476235,-3.88e-03
+Table 3,29,Node horizontal coordinate (km),4307,10.97,10.965199873670763,4.80e-03
+Table 3,29,Node ordinate (km),4340,3.87,3.874959796664995,-4.96e-03
+Table 3,30,Node horizontal coordinate (km),4308,10.25,10.25133213385748,-1.33e-03
+Table 3,30,Node ordinate (km),4341,3.89,3.8925465756052926,-2.55e-03
+Table 3,31,Node horizontal coordinate (km),4309,9.98,9.983228203886247,-3.23e-03
+Table 3,31,Node ordinate (km),4342,3.02,3.0169139998263343,3.09e-03
+Table 3,32,Node horizontal coordinate (km),4310,5.16,5.158932252848495,1.07e-03
+Table 3,32,Node ordinate (km),4343,3.52,3.516549944111466,3.45e-03
+Table 4,CAHA 1,Charging speed ratio,288,0.7036,0.7035676550035967,3.23e-05
+Table 4,CAHA 2,Charging speed ratio,289,0.4850,0.4849637193245684,3.63e-05
+Table 4,CAHA 3,Charging speed ratio,290,0.1146,0.11461282117064009,-1.28e-05
+Table 4,CAHA 4,Charging speed ratio,291,0.6649,0.664855567140206,4.44e-05
+Table 4,CAHA 5,Charging speed ratio,292,0.3654,0.36537389168912127,2.61e-05
+Table 6,CAHA 1,Charging speed ratio,288,0.7036,0.7035676550035967,3.23e-05
+Table 6,CAHA 2,Charging speed ratio,289,0.4850,0.4849637193245684,3.63e-05
+Table 6,CAHA 3,Charging speed ratio,290,0.1146,0.11461282117064009,-1.28e-05
+Table 6,CAHA 4,Charging speed ratio,291,0.6649,0.664855567140206,4.44e-05
+Table 6,CAHA 5,Charging speed ratio,292,0.3654,0.36537389168912127,2.61e-05
+Table 6,AHA 1,Charging speed ratio,328,0.6802,0.6802038503705068,-3.85e-06
+Table 6,AHA 2,Charging speed ratio,329,0.0534,0.05344442131848633,-4.44e-05
+Table 6,AHA 3,Charging speed ratio,330,0.3567,0.3566555372775963,4.45e-05
+Table 6,AHA 4,Charging speed ratio,331,0.4983,0.49830459603553257,-4.60e-06
+Table 6,AHA 5,Charging speed ratio,332,0.4344,0.4344405382202939,-4.05e-05
+Table 6,PSO 1,Charging speed ratio,278,0.5947,0.5946633714525679,3.66e-05
+Table 6,PSO 2,Charging speed ratio,279,0.5657,0.5657385720857145,-3.86e-05
+Table 6,PSO 3,Charging speed ratio,280,0.7165,0.7165423972500493,-4.24e-05
+Table 6,PSO 4,Charging speed ratio,281,0.5113,0.5113114481688976,-1.14e-05
+Table 6,PSO 5,Charging speed ratio,282,0.7764,0.7764012119334918,-1.21e-06
