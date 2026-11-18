@@ -12,6 +12,10 @@
 Sixia Fan, Xiangyu Zeng, Lanxin Li, Shuqi Xu. "Improved artificial hummingbird algorithm for electric vehicle charging station fast and slow charging location determination method." *PLOS One* 2025; 20(9): e0332872.
 [doi:10.1371/journal.pone.0332872](https://doi.org/10.1371/journal.pone.0332872) · [Europe PMC](https://europepmc.org/article/PMC/PMC12483277).
 
+## Important
+
+Findings discussed in this README file are presented for informational purposes only. Nothing shown or expressed is intended to be an accusation of misconduct against any party, nor should be used in place of an independent investigation by responsible authorities. We believe the material included here is accurate; however, this material has not been independently verified, audited, or tested. We cannot and do not guarantee that it is error-free. Everything here is based on publicly available information, which may be incomplete or in error. Additional information, such as raw data or clarification by the authors, could affect the information presented and any concerns expressed. So far as we know, none of the authors involved in the production of this material have any financial conflicts of interest with the research or researchers discussed.
+
 ## Tables
 
 The paper proposes a four-objective siting model for EV fast and slow charging stations, solved with an improved artificial hummingbird algorithm (CAHA). Section 5 ("Case analysis") says:
@@ -215,7 +219,3 @@ cd rngdetect_replay_kit && python replay.py
 ```
 
 **Funding stated** (Funding statement). "This work was supported by Ministry of Education Humanities and Social Sciences (Project no. 20YJCZH027 to FSX), Key topics of the committee of education ministry (Project no. JZW2021030 to FSX) , Shanghai Educational Science Research Program – Philosophy and Social Sciences Research Project for Shanghai Universities (Project no. 2024ZSW003 to FSX), Shanghai Key Course Construction: Logistics Economics (Project no. 2023 to FSX, and key course construction of e-commerce in Shanghai Dianji University (Project no. 2025 to FSX)."
-
-## Important
-
-Findings discussed in this README file are presented for informational purposes only. Nothing shown or expressed is intended to be an accusation of misconduct against any party, nor should be used in place of an independent investigation by responsible authorities. We believe the material included here is accurate; however, this material has not been independently verified, audited, or tested. We cannot and do not guarantee that it is error-free. Everything here is based on publicly available information, which may be incomplete or in error. Additional information, such as raw data or clarification by the authors, could affect the information presented and any concerns expressed. So far as we know, none of the authors involved in the production of this material have any financial conflicts of interest with the research or researchers discussed.
